@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0.0",
+  "id": "1e337b1b-44a7-43dd-b8ea-b98621672025",
+  "actor_alias": "bunaken-observer-01",
+  "action": "create",
+  "observation_id": "37eb05f5-48a0-4516-a107-86e6eedb7138",
+  "previous_revision": null,
+  "new_revision": 1,
+  "created_at": "2026-12-06T08:39:56.952Z",
+  "parent_commit_sha": "275c62c44f9a7b5930d8cd9633900d9e63c5fda6"
+}

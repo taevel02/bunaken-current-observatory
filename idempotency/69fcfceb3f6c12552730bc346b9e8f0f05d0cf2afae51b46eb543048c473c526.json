@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "request_digest": "69fcfceb3f6c12552730bc346b9e8f0f05d0cf2afae51b46eb543048c473c526",
+  "request_hash": "368421bbe9a8d467c2846b50c4918b634584abc3d6a193b56ee11a006ebf309f",
+  "request_type": "create",
+  "result": {
+    "id": "37eb05f5-48a0-4516-a107-86e6eedb7138",
+    "revision": 1,
+    "record_status": "active",
+    "revision_path": "observations/37eb05f5-48a0-4516-a107-86e6eedb7138/revisions/000001.json"
+  },
+  "created_at": "2026-12-06T08:39:56.952Z"
+}
